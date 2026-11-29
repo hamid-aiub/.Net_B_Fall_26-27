@@ -1,7 +1,10 @@
-﻿using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
+﻿using IntroToWebApi_B.DTOs;
+using IntroToWebApi_B.DTOs.Auth;
 using IntroToWebApi_B.EF;
+using IntroToWebApi_B.Guard;
 using IntroToWebApi_B.Model;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
 
 namespace IntroToWebApi_B.Controllers
 {
@@ -16,10 +19,21 @@ namespace IntroToWebApi_B.Controllers
         }
 
         [HttpGet]
+        [SessionAuthorizer]
         public IActionResult getUsers()
         {
             var users = _context.Users.ToList();
-            return Ok(users);
+            var userDtos = new List<UserDto>();
+            foreach (var user in users)
+            {
+                userDtos.Add(new UserDto
+                {
+                    id = user.id,
+                    email = user.email,
+                    role = user.role
+                });
+            }
+            return Ok(userDtos);
         }
 
         [HttpPost]
@@ -58,7 +72,18 @@ namespace IntroToWebApi_B.Controllers
             return Ok(new { message = "User deleted successfully" });
         }
 
-        [HttpPost("login")]
+        [HttpPost("auth/login")]
+        public IActionResult Login(LoginDto user)
+        {
+            var res  = _context.Users.FirstOrDefault(u=>u.email == user.email && u.password == user.password);
+            if (res == null)
+            {
+                return Unauthorized(new { message = "Invalid email or password" });
+            }
+            HttpContext.Session.SetString("email", res.email);
+            return Ok(new { message = "Login successful" });
+        }
+
 
 
     }
