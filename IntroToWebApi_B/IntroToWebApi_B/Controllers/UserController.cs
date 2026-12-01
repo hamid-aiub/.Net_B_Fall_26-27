@@ -1,10 +1,12 @@
-﻿using IntroToWebApi_B.DTOs;
+﻿using AutoMapper;
+using IntroToWebApi_B.DTOs;
 using IntroToWebApi_B.DTOs.Auth;
 using IntroToWebApi_B.EF;
 using IntroToWebApi_B.Guard;
 using IntroToWebApi_B.Model;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace IntroToWebApi_B.Controllers
 {
@@ -13,9 +15,11 @@ namespace IntroToWebApi_B.Controllers
     public class UserController : ControllerBase
     {
         private readonly AppDbContext _context;
-        public UserController(AppDbContext context)
+        private readonly IMapper _mapper;
+        public UserController(AppDbContext context, IMapper mapper)
         {
             _context = context;
+            _mapper = mapper;
         }
 
         [HttpGet]
@@ -34,6 +38,14 @@ namespace IntroToWebApi_B.Controllers
                 });
             }
             return Ok(userDtos);
+        }
+
+        [HttpGet("auto-mapper")]
+        public IActionResult getMappingUsers()
+        {
+            var users = _context.Users.Include(u=>u.UserProfile).ToList();
+            var mappedUsers = _mapper.Map<List<UserDto>>(users);
+            return Ok(mappedUsers);
         }
 
         [HttpPost]

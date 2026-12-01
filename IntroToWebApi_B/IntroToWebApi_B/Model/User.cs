@@ -18,5 +18,7 @@ namespace IntroToWebApi_B.Model
         [Required(ErrorMessage = "Role is required")]
         public string role { get; set; }
 
+        public UserProfile? UserProfile { get; set; }
+
     }
 }
