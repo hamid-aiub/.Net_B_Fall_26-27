@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\teacher\\source\\repos\\Tier_B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D88ADAD-EE31-9B69-1BC8-455960AB4524}|Tier_B.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D88ADAD-EE31-9B69-1BC8-455960AB4524}|Tier_B.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F72A567-97A1-7107-DFC0-9511C34181FD}|Tier_B.DAL\\Tier_B.DAL.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\tier_b.dal\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F72A567-97A1-7107-DFC0-9511C34181FD}|Tier_B.DAL\\Tier_B.DAL.csproj|solutionrelative:tier_b.dal\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69852F5-129F-3F2D-00A3-3B7C79FDEC07}|Tier_B.BLL\\Tier_B.BLL.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\tier_b.bll\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69852F5-129F-3F2D-00A3-3B7C79FDEC07}|Tier_B.BLL\\Tier_B.BLL.csproj|solutionrelative:tier_b.bll\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F72A567-97A1-7107-DFC0-9511C34181FD}|Tier_B.DAL\\Tier_B.DAL.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\tier_b.dal\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F72A567-97A1-7107-DFC0-9511C34181FD}|Tier_B.DAL\\Tier_B.DAL.csproj|solutionrelative:tier_b.dal\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D88ADAD-EE31-9B69-1BC8-455960AB4524}|Tier_B.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1D88ADAD-EE31-9B69-1BC8-455960AB4524}|Tier_B.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D88ADAD-EE31-9B69-1BC8-455960AB4524}|Tier_B.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D88ADAD-EE31-9B69-1BC8-455960AB4524}|Tier_B.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69852F5-129F-3F2D-00A3-3B7C79FDEC07}|Tier_B.BLL\\Tier_B.BLL.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\tier_b.bll\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69852F5-129F-3F2D-00A3-3B7C79FDEC07}|Tier_B.BLL\\Tier_B.BLL.csproj|solutionrelative:tier_b.bll\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D88ADAD-EE31-9B69-1BC8-455960AB4524}|Tier_B.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\tier_b.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D88ADAD-EE31-9B69-1BC8-455960AB4524}|Tier_B.csproj|solutionrelative:tier_b.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F72A567-97A1-7107-DFC0-9511C34181FD}|Tier_B.DAL\\Tier_B.DAL.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\tier_b.dal\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F72A567-97A1-7107-DFC0-9511C34181FD}|Tier_B.DAL\\Tier_B.DAL.csproj|solutionrelative:tier_b.dal\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69852F5-129F-3F2D-00A3-3B7C79FDEC07}|Tier_B.BLL\\Tier_B.BLL.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\tier_b.bll\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69852F5-129F-3F2D-00A3-3B7C79FDEC07}|Tier_B.BLL\\Tier_B.BLL.csproj|solutionrelative:tier_b.bll\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69852F5-129F-3F2D-00A3-3B7C79FDEC07}|Tier_B.BLL\\Tier_B.BLL.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\tier_b.bll\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69852F5-129F-3F2D-00A3-3B7C79FDEC07}|Tier_B.BLL\\Tier_B.BLL.csproj|solutionrelative:tier_b.bll\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F72A567-97A1-7107-DFC0-9511C34181FD}|Tier_B.DAL\\Tier_B.DAL.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\tier_b.dal\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F72A567-97A1-7107-DFC0-9511C34181FD}|Tier_B.DAL\\Tier_B.DAL.csproj|solutionrelative:tier_b.dal\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F72A567-97A1-7107-DFC0-9511C34181FD}|Tier_B.DAL\\Tier_B.DAL.csproj|c:\\users\\teacher\\source\\repos\\tier_b\\tier_b.dal\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F72A567-97A1-7107-DFC0-9511C34181FD}|Tier_B.DAL\\Tier_B.DAL.csproj|solutionrelative:tier_b.dal\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.BLL\\DTOs\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "Tier_B.BLL\\DTOs\\CreateUserDto.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.BLL\\DTOs\\CreateUserDto.cs",
+              "RelativeToolTip": "Tier_B.BLL\\DTOs\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:10:39.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:06:14.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-08T10:04:40.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:04:04.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.DAL\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Tier_B.DAL\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.DAL\\Model\\User.cs",
+              "RelativeToolTip": "Tier_B.DAL\\Model\\User.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:45:01.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.DAL\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Tier_B.DAL\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.DAL\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Tier_B.DAL\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:48:51.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.BLL\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Tier_B.BLL\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.BLL\\DependencyInjection.cs",
+              "RelativeToolTip": "Tier_B.BLL\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:58:57.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Tier_B",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.csproj",
+              "RelativeDocumentMoniker": "Tier_B.csproj",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.csproj",
+              "RelativeToolTip": "Tier_B.csproj",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-08T10:01:24.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.BLL\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Tier_B.BLL\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.BLL\\Services\\UserService.cs",
+              "RelativeToolTip": "Tier_B.BLL\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:58:37.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.BLL\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "Tier_B.BLL\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.BLL\\Services\\IUserService.cs",
+              "RelativeToolTip": "Tier_B.BLL\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:58:28.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.DAL\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Tier_B.DAL\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.DAL\\DependencyInjection.cs",
+              "RelativeToolTip": "Tier_B.DAL\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:55:53.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.DAL\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Tier_B.DAL\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.DAL\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Tier_B.DAL\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:47:43.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.DAL\\EF\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Tier_B.DAL\\EF\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\teacher\\source\\repos\\Tier_B\\Tier_B.DAL\\EF\\AppDbContext.cs",
+              "RelativeToolTip": "Tier_B.DAL\\EF\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:46:46.68Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
